@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "wemining-overlay",
+  "version": "${version}",
+  "name": "WeMining Overlay",
+  "description": "Highlights whitelisted blocks inside your Litematica selection through walls with per-block colors, updating instantly as blocks change, and raises an optional sound-and-chat alarm for blacklisted blocks.",
+  "authors": [
+    "wemining"
+  ],
+  "license": "LGPL-3.0-or-later",
+  "icon": "assets/wemining-overlay/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.wemining.overlay.WeMiningOverlay"
+    ],
+    "modmenu": [
+      "com.wemining.overlay.compat.WeminingModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2-",
+    "malilib": ">=0.29.2- <0.30.0-",
+    "litematica": ">=0.28.4-"
+  },
+  "mixins": [
+    {
+      "config": "wemining-overlay.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

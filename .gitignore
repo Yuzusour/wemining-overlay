@@ -1,0 +1,12 @@
+# Gradle
+.gradle/
+build/
+# dev run dir
+run/
+# third-party mod jars used as compileOnly (not redistributed)
+libs/*.jar
+# OS / IDE
+.DS_Store
+*.iml
+.idea/
+PLAN.md

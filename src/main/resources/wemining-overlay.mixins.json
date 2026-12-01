@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.wemining.overlay.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinLevelChunk"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
